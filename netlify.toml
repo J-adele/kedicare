@@ -1,5 +1,4 @@
 [build]
-<<<<<<< HEAD
   command = "npm run build"
   publish = "."
   # Treat the "api" directory as the folder for Netlify serverless functions.
